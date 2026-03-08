@@ -36,27 +36,104 @@
             infrastructure.
         </p>
 
-        <div class="grid grid-2">
+        <div class="projects-vertical-stack">
 
-            <!-- Project 1 -->
-            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-                <img id="rldrone-gif" src="rldrone.gif" alt="AI Drone Navigation Simulator" class="project-image"
-                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0; object-fit: fill;">
-                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
+            <style>
+                @keyframes pulse-dot {
+                    0% {
+                        transform: scale(0.95);
+                        opacity: 0.5;
+                    }
+
+                    50% {
+                        transform: scale(1.2);
+                        opacity: 1;
+                    }
+
+                    100% {
+                        transform: scale(0.95);
+                        opacity: 0.5;
+                    }
+                }
+            </style>
+
+            <!-- Project in progress (Autonomous Search & Rescue Drone) -->
+            <article class="card horizontal-card" style="position: relative;">
+
+                <div
+                    style="position: absolute; top: 12px; left: 12px; background-color: rgba(20, 20, 20, 0.85); backdrop-filter: blur(4px); color: #fff; padding: 6px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; display: flex; align-items: center; gap: 8px; z-index: 10; border: 1px solid rgba(255,255,255,0.2);">
+                    <span
+                        style="display: block; width: 8px; height: 8px; background-color: #f59e0b; border-radius: 50%; animation: pulse-dot 2s infinite ease-in-out;"></span>
+                    IN DEVELOPMENT
+                </div>
+
+                <div class="project-image-container">
+                    <img src="isaac_drones.gif" alt="Autonomous Search & Rescue Simulation" class="project-image"
+                        style="filter: contrast(0.8) brightness(0.9);">
+                </div>
+
+                <div class="project-content">
                     <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                        <h3 style="font-size: 1.25rem; margin: 0;">AI Drone Navigation Simulator</h3>
+                        <h3 style="font-size: 1.5rem; margin: 0;">Autonomous Search & Rescue Drone</h3>
                     </div>
-                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                        <span class="tag">PyTorch</span>
-                        <span class="tag">Stable-Baselines3</span>
-                        <span class="tag">Gymnasium</span>
-                        <span class="tag">Pygame</span>
+
+                    <p>
+                        Autonomous RL disaster-response agent developed in NVIDIA Isaac Sim. Features a U-Net pipeline
+                        for synthetic depth-map generation, optimizing navigation efficiency and victim detection in
+                        complex 3D environments.
+                    </p>
+
+                    <div class="flex"
+                        style="flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; margin-bottom: 0.75rem;">
+                        <span class="tag">Reinforcement Learning</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Neural Networks</span>
+                        <span class="tag">NVIDIA Isaac Sim</span>
+                    </div>
+
+                    <div style="margin-top: auto; padding-top: 0.5rem;">
+                        <div
+                            style="display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-secondary); margin-bottom: 0.3rem; font-family: var(--font-mono);">
+                            <span>Phase: Infrastructure Setup</span>
+                            <span>30%</span>
+                        </div>
+                        <div
+                            style="width: 100%; background-color: var(--bg-body); height: 6px; border-radius: 1.5px; overflow: hidden; border: 1px solid var(--border-color);">
+                            <div style="width: 30%; background-color: #f59e0b; height: 100%; border-radius: 1.5px;">
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                            <a href="https://www.canva.com/design/DAHBeezJY6g/fXwGdDcv-MOob19JEyXCrQ/edit?utm_content=DAHBeezJY6g&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+                                class="btn btn-outline small-text" target="_blank">View Presentation</a>
+                            <a href="final_proj_document.pdf" class="btn btn-outline small-text" target="_blank">View
+                                Document</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 1 (AI Drone Navigation) -->
+            <article class="card horizontal-card">
+                <div class="project-image-container">
+                    <img id="rldrone-gif" src="rldrone.gif" alt="AI Drone Navigation Simulator" class="project-image"
+                        style="object-fit: fill;">
+                </div>
+                <div class="project-content">
+                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.5rem; margin: 0;">AI Drone Navigation Simulator</h3>
                     </div>
                     <p>
                         Designed a suite of 2D reinforcement learning simulations to train and evaluate drone navigation
                         policies. Engineered custom scenarios for maze navigation, missile evasion, and gate racing.
                         Implemented and benchmarked SAC and TQC algorithms to establish baselines for complex 3D tasks.
                     </p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; margin-bottom: 1rem;">
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">Stable-Baselines3</span>
+                        <span class="tag">Gymnasium</span>
+                        <span class="tag">Pygame</span>
+                    </div>
                     <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
                         <a href="https://gamma.app/docs/-ufd43yrdanrwf48" target="_blank"
                             class="btn btn-outline small-text">View Presentation</a>
@@ -64,49 +141,14 @@
                 </div>
             </article>
 
-            <!-- Project 2 -->
-            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-                <img src="mynews_thumb.png" data-full="mynews.png" alt="Real-Time News & Community Portal"
-                    class="project-image"
-                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0;">
-                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
-                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                        <h3 style="font-size: 1.25rem; margin: 0;">Real-Time News & Community Portal</h3>
-                    </div>
-                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                        <span class="tag">ASP.NET Core</span>
-                        <span class="tag">SQL Server</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Firebase</span>
-                    </div>
-                    <p>
-                        A comprehensive full-stack web application engineered for dynamic content delivery and real-time
-                        user engagement. Built with a secure JWT authentication system, it features live per-article
-                        Firebase chat, integrated text-to-speech accessibility, push notifications, and an interactive
-                        global news map.
-                    </p>
-                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                        <a href="https://proj.ruppin.ac.il/cgroup2/test2/tar5/client/news-moty/index.html"
-                            target="_blank" class="btn btn-outline small-text">View Live Demo</a>
-                        <a href="https://github.com/rupcgroup25-2/NewsSite-Final-Project" target="_blank"
-                            class="btn btn-outline small-text">GitHub Repo</a>
-                    </div>
+            <!-- Project 2 (Drone Detection) -->
+            <article class="card horizontal-card">
+                <div class="project-image-container">
+                    <img src="yolo.gif" alt="Real-Time Drone Object Detection" class="project-image">
                 </div>
-            </article>
-
-            <!-- Project 3 -->
-            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
-                <img src="yolo.gif" alt="Real-Time Drone Object Detection" class="project-image"
-                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0;">
-                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
+                <div class="project-content">
                     <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                        <h3 style="font-size: 1.25rem; margin: 0;">Real-Time Drone Object Detection</h3>
-                    </div>
-                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                        <span class="tag">YOLO11</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">Synthetic Data</span>
-                        <span class="tag">Transfer Learning</span>
+                        <h3 style="font-size: 1.5rem; margin: 0;">Real-Time Drone Object Detection</h3>
                     </div>
                     <p>
                         Developed an algorithm to generate custom synthetic training data to overcome real-world data
@@ -114,9 +156,47 @@
                         Using this dataset, I engineered and fine-tuned a lightweight YOLO11 model that achieves
                         94% mAP@50 accuracy at 131 FPS for real-time aerial navigation.
                     </p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; margin-bottom: 1rem;">
+                        <span class="tag">YOLO11</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Synthetic Data</span>
+                        <span class="tag">Transfer Learning</span>
+                    </div>
                     <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                        <a href="https://www.canva.com/design/DAG-agDgW7E/Gmew3BDI2Ayct0lStiaymg/view?utm_content=DAG-agDgW7E&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1322a2f151"
+                        <a href="https://gamma.app/docs/-ufd43yrdanrwf48?mode=present#card-nw29e3zkr8sji4j"
                             class="btn btn-outline small-text" target="_blank">View Presentation</a>
+                        <a href="yolo_document.pdf" class="btn btn-outline small-text" target="_blank">View Document</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 (News Portal) -->
+            <article class="card horizontal-card">
+                <div class="project-image-container">
+                    <img src="mynews_thumb.png" data-full="mynews.png" alt="Real-Time News & Community Portal"
+                        class="project-image">
+                </div>
+                <div class="project-content">
+                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.5rem; margin: 0;">Real-Time News & Community Portal</h3>
+                    </div>
+                    <p>
+                        A comprehensive full-stack web application engineered for dynamic content delivery and real-time
+                        user engagement. Built with a secure JWT authentication system, it features live per-article
+                        Firebase chat, integrated text-to-speech accessibility, push notifications, and an interactive
+                        global news map.
+                    </p>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; margin-bottom: 1rem;">
+                        <span class="tag">ASP.NET Core</span>
+                        <span class="tag">SQL Server</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Firebase</span>
+                    </div>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <a href="https://proj.ruppin.ac.il/cgroup2/test2/tar5/client/news-moty/index.html"
+                            target="_blank" class="btn btn-outline small-text">View Live Demo</a>
+                        <a href="https://github.com/rupcgroup25-2/NewsSite-Final-Project" target="_blank"
+                            class="btn btn-outline small-text">GitHub Repo</a>
                     </div>
                 </div>
             </article>
