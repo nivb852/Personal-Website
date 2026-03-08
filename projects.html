@@ -39,76 +39,82 @@
         <div class="grid grid-2">
 
             <!-- Project 1 -->
-            <article class="card">
-                <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                    <h3 style="font-size: 1.25rem; margin: 0;">Autonomous Drone Navigation</h3>
-                    <span class="tag"
-                        style="border-color: var(--status-success); color: var(--status-success);">v2.0</span>
-                </div>
-                <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                    <span class="tag">Python</span>
-                    <span class="tag">Reinforcement Learning</span>
-                    <span class="tag">ROS</span>
-                </div>
-                <p>
-                    <strong>Problem:</strong> Standard GPS navigation fails in GPS-denied indoor environments.
-                </p>
-                <p>
-                    <strong>Solution:</strong> Implemented a deep reinforcement learning agent trained in simulation
-                    (Gazebo) to navigate using only onboard monocular camera data.
-                </p>
-                <p>
-                    <strong>Outcome:</strong> Achieved 85% success rate in unknown simulated corridors.
-                </p>
-                <div style="margin-top: 1.5rem;">
-                    <a href="#" class="btn btn-outline small-text">View Simulation</a>
+            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <img id="rldrone-gif" src="rldrone.gif" alt="Autonomous Navigation RL Environments"
+                    class="project-image"
+                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0; object-fit: fill;">
+                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
+                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.25rem; margin: 0;">Autonomous Navigation RL Environments</h3>
+                    </div>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">Stable-Baselines3</span>
+                        <span class="tag">Gymnasium</span>
+                        <span class="tag">Pygame</span>
+                    </div>
+                    <p>
+                        Designed a suite of 2D reinforcement learning simulations to train and evaluate drone navigation
+                        policies. Engineered custom scenarios for maze navigation, missile evasion, and gate racing.
+                        Implemented and benchmarked SAC and TQC algorithms to establish baselines for complex 3D tasks.
+                    </p>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <a href="#" class="btn btn-outline small-text">GitHub Repo</a>
+                        <a href="#" class="btn btn-outline small-text">View Demo</a>
+                    </div>
                 </div>
             </article>
 
             <!-- Project 2 -->
-            <article class="card">
-                <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                    <h3 style="font-size: 1.25rem; margin: 0;">Surf Conditions Reporter</h3>
-                    <span class="tag">Deployed</span>
-                </div>
-                <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                    <span class="tag">C#</span>
-                    <span class="tag">ASP.NET Core</span>
-                    <span class="tag">PostgreSQL</span>
-                </div>
-                <p>
-                    <strong>Problem:</strong> Surfers need real-time, aggregated data from multiple unstable weather
-                    APIs.
-                </p>
-                <p>
-                    <strong>Solution:</strong> Built a resilient backend service that aggregates, caches, and normalizes
-                    data from 3 different sources. efficient caching strategy reduced API costs by 40%.
-                </p>
-                <div style="margin-top: 1.5rem;">
-                    <a href="#" class="btn btn-outline small-text">View Source</a>
+            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <img src="mynews_thumb.png" data-full="mynews.png" alt="Interactive News Platform" class="project-image"
+                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0;">
+                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
+                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.25rem; margin: 0;">Interactive News Platform</h3>
+                    </div>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                        <span class="tag">ASP.NET Core</span>
+                        <span class="tag">MS-SQL</span>
+                        <span class="tag">C#</span>
+                    </div>
+                    <p>
+                        A full-stack web application focused on user engagement with news content, featuring
+                        community-driven tools for sharing, commenting, and reporting.
+                    </p>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <a href="https://proj.ruppin.ac.il/cgroup2/test2/tar5/client/news-moty/index.html"
+                            target="_blank" class="btn btn-outline small-text">View Site</a>
+                        <a href="https://github.com/rupcgroup25-2/NewsSite-Final-Project" target="_blank"
+                            class="btn btn-outline small-text">GitHub Repo</a>
+                    </div>
                 </div>
             </article>
 
             <!-- Project 3 -->
-            <article class="card">
-                <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
-                    <h3 style="font-size: 1.25rem; margin: 0;">Arduino Robotics Arm</h3>
-                    <span class="tag">Hardware</span>
-                </div>
-                <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
-                    <span class="tag">C++</span>
-                    <span class="tag">Arduino</span>
-                    <span class="tag">Servo Control</span>
-                </div>
-                <p>
-                    <strong>Problem:</strong> Low-cost educational robotics kits often lack precise control interfaces.
-                </p>
-                <p>
-                    <strong>Solution:</strong> Designed a 4-DOF robotic arm with a custom Inverse Kinematics solver
-                    running on an Arduino Uno.
-                </p>
-                <div style="margin-top: 1.5rem;">
-                    <a href="#" class="btn btn-outline small-text">View Schematic</a>
+            <article class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
+                <img src="yolo.gif" alt="Autonomous Drone Vision" class="project-image"
+                    style="border-bottom: 1px solid var(--border-color); margin-bottom: 0; border-radius: 0;">
+                <div style="padding: var(--space-md); flex: 1; display: flex; flex-direction: column;">
+                    <div class="flex justify-between items-center" style="margin-bottom: 1rem;">
+                        <h3 style="font-size: 1.25rem; margin: 0;">Autonomous Drone Vision: Real-Time Gate Detection
+                        </h3>
+                    </div>
+                    <div class="flex" style="flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                        <span class="tag">YOLO11</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Synthetic Data</span>
+                        <span class="tag">Transfer Learning</span>
+                    </div>
+                    <p>
+                        Engineered a lightweight YOLO11 object detection model for an autonomous drone simulation.
+                        Developed an algorithm to generate custom synthetic training data, achieving 94% mAP@50
+                        accuracy and 131 FPS for real-time aerial navigation.
+                    </p>
+                    <div style="margin-top: auto; padding-top: 1.5rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <a href="https://www.canva.com/design/DAG-agDgW7E/Gmew3BDI2Ayct0lStiaymg/view?utm_content=DAG-agDgW7E&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h1322a2f151"
+                            class="btn btn-outline small-text" target="_blank">View Presentation</a>
+                    </div>
                 </div>
             </article>
 
@@ -153,6 +159,12 @@
         Email copied to clipboard!
     </div>
 
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
     <script>
         // Simple Mobile Menu Toggle
         document.getElementById('mobile-menu').addEventListener('click', function () {
@@ -175,6 +187,38 @@
             }, function (err) {
                 console.error('Could not copy text: ', err);
             });
+        }
+
+        // Image Modal Logic
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("modalImg");
+        const closeBtn = document.getElementById("closeModal");
+
+        // Add click event to all project images
+        document.querySelectorAll('.project-image').forEach(image => {
+            image.addEventListener('click', function () {
+                modal.classList.add('active');
+                // Use data-full if it exists, otherwise fallback to src
+                const fullRes = this.getAttribute('data-full');
+                modalImg.src = fullRes || this.src || this.querySelector('source')?.src;
+            });
+        });
+
+        // Close modal
+        closeBtn.onclick = () => modal.classList.remove('active');
+        window.onclick = (event) => {
+            if (event.target == modal) {
+                modal.classList.remove('active');
+            }
+        }
+
+        // Force non-looping GIF to repeat (rldrone.gif) every 6s
+        const rlGif = document.getElementById('rldrone-gif');
+        if (rlGif) {
+            setInterval(() => {
+                const originalSrc = rlGif.src.split('?')[0];
+                rlGif.src = originalSrc + '?t=' + new Date().getTime();
+            }, 12000);
         }
     </script>
 </body>
