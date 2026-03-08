@@ -4,10 +4,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills & Tech Stack | Niv Bitton</title>
+    <title>Technical Arsenal | Niv Bitton</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;600&display=swap"
         rel="stylesheet">
+    <style>
+        /* Minimal additions for the compact grid layout */
+        .skill-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .icon-box {
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            padding: 0.5rem;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .skill-desc {
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            min-height: 42px;
+            /* Keeps tags aligned across cards */
+        }
+
+        .tags-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        /* Slightly beefing up your default .tag for the skills page */
+        .skills-page-tag {
+            background: rgba(51, 65, 85, 0.3);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 0.35rem 0.85rem;
+            border-radius: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            transition: all 0.2s ease;
+        }
+
+        .skills-page-tag:hover {
+            border-color: var(--text-accent);
+            color: var(--text-accent);
+            background: rgba(56, 189, 248, 0.05);
+        }
+
+        .grid-2-fixed {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-md);
+        }
+
+        @media (min-width: 601px) {
+            .grid-2-fixed {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -31,120 +95,120 @@
 
     <div class="container section">
         <h1 class="mono-text">Technical Arsenal</h1>
-        <p style="margin-bottom: 3rem;">Tools and technologies I use to build systems.</p>
+        <p style="max-width: 700px; margin-bottom: 3rem; color: var(--text-secondary);">
+            A breakdown of the languages, frameworks, and tools I leverage to build everything from full-stack web
+            platforms to GPU-accelerated autonomous robotics simulations.
+        </p>
 
-        <div class="grid grid-2">
+        <div class="grid-2-fixed">
 
-            <!-- Category 1 -->
-            <div class="card">
-                <h3 class="mono-text">Languages</h3>
-                <div style="margin-top: 1.5rem;">
-                    <div style="margin-bottom: 1rem;">
-                        <div class="flex justify-between items-center" style="margin-bottom: 0.25rem;">
-                            <span class="mono-text small-text">Python (NumPy, Pandas, PyTorch)</span>
-                            <span class="tag">Expert</span>
-                        </div>
-                        <div style="height: 4px; background: var(--border-color); border-radius: 2px;">
-                            <div style="height: 100%; width: 90%; background: var(--text-accent); border-radius: 2px;">
-                            </div>
-                        </div>
+            <article class="card">
+                <div class="skill-header">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-accent)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v8"></path>
+                            <path d="M12 14v8"></path>
+                            <path d="M4.93 4.93l5.66 5.66"></path>
+                            <path d="M13.41 13.41l5.66 5.66"></path>
+                            <path d="M2 12h8"></path>
+                            <path d="M14 12h8"></path>
+                            <path d="M4.93 19.07l5.66-5.66"></path>
+                            <path d="M13.41 10.59l5.66-5.66"></path>
+                        </svg>
                     </div>
-                    <div style="margin-bottom: 1rem;">
-                        <div class="flex justify-between items-center" style="margin-bottom: 0.25rem;">
-                            <span class="mono-text small-text">C++ / C</span>
-                            <span class="tag">Advanced</span>
-                        </div>
-                        <div style="height: 4px; background: var(--border-color); border-radius: 2px;">
-                            <div style="height: 100%; width: 85%; background: var(--text-accent); border-radius: 2px;">
-                            </div>
-                        </div>
-                    </div>
-                    <div style="margin-bottom: 1rem;">
-                        <div class="flex justify-between items-center" style="margin-bottom: 0.25rem;">
-                            <span class="mono-text small-text">C# / .NET</span>
-                            <span class="tag">Proficient</span>
-                        </div>
-                        <div style="height: 4px; background: var(--border-color); border-radius: 2px;">
-                            <div style="height: 100%; width: 75%; background: var(--text-accent); border-radius: 2px;">
-                            </div>
-                        </div>
-                    </div>
-                    <div style="margin-bottom: 1rem;">
-                        <div class="flex justify-between items-center" style="margin-bottom: 0.25rem;">
-                            <span class="mono-text small-text">JavaScript / HTML / CSS</span>
-                            <span class="tag">Competent</span>
-                        </div>
-                        <div style="height: 4px; background: var(--border-color); border-radius: 2px;">
-                            <div style="height: 100%; width: 60%; background: var(--text-accent); border-radius: 2px;">
-                            </div>
-                        </div>
-                    </div>
+                    <h3 style="margin: 0; font-size: 1.2rem;">AI & Robotics</h3>
                 </div>
-            </div>
-
-            <!-- Category 2 -->
-            <div class="card">
-                <h3 class="mono-text">Robotics & Systems</h3>
-                <ul style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem;">
-                    <li class="flex items-center">
-                        <span style="color: var(--status-success); margin-right: 0.5rem;">&gt;</span>
-                        ROS / ROS2 (Robot Operating System)
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--status-success); margin-right: 0.5rem;">&gt;</span>
-                        Gazebo Simulation
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--status-success); margin-right: 0.5rem;">&gt;</span>
-                        Arduino / Microcontrollers
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--status-success); margin-right: 0.5rem;">&gt;</span>
-                        Computer Vision (OpenCV)
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--status-success); margin-right: 0.5rem;">&gt;</span>
-                        Sensors (LIDAR, IMU, Cameras)
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Category 3 -->
-            <div class="card">
-                <h3 class="mono-text">Backend & Tools</h3>
-                <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
-                    <span class="tag">Git / GitHub</span>
-                    <span class="tag">Linux / Bash</span>
-                    <span class="tag">SQL</span>
-                    <span class="tag">REST APIs</span>
+                <p class="skill-desc">Experience in autonomous agents, computer vision, and high-fidelity physical
+                    simulations for drone navigation.</p>
+                <div class="tags-wrapper">
+                    <span class="skills-page-tag">Python</span>
+                    <span class="skills-page-tag">PyTorch</span>
+                    <span class="skills-page-tag">Reinforcement Learning</span>
+                    <span class="skills-page-tag">Neural Networks</span>
+                    <span class="skills-page-tag">NVIDIA Isaac Sim</span>
+                    <span class="skills-page-tag">Gymnasium</span>
                 </div>
-            </div>
+            </article>
 
-            <!-- Category 4 -->
-            <div class="card">
-                <h3 class="mono-text">Soft Skills</h3>
-                <ul style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.75rem;">
-                    <li class="flex items-center">
-                        <span style="color: var(--text-accent); margin-right: 0.5rem;">#</span>
-                        Technical Mentorship
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--text-accent); margin-right: 0.5rem;">#</span>
-                        Teaching Complex Concepts
-                    </li>
-                    <li class="flex items-center">
-                        <span style="color: var(--text-accent); margin-right: 0.5rem;">#</span>
-                        Team Leadership
-                    </li>
-                </ul>
-            </div>
+            <article class="card">
+                <div class="skill-header">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-accent)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.2rem;">Full-Stack Development</h3>
+                </div>
+                <p class="skill-desc">Architecting robust backend systems and dynamic, real-time user interfaces for web
+                    applications.</p>
+                <div class="tags-wrapper">
+                    <span class="skills-page-tag">C# / .NET Core</span>
+                    <span class="skills-page-tag">JavaScript</span>
+                    <span class="skills-page-tag">HTML5 / CSS3</span>
+                    <span class="skills-page-tag">SQL Server</span>
+                    <span class="skills-page-tag">Firebase</span>
+                    <span class="skills-page-tag">Bootstrap 5</span>
+                    <span class="skills-page-tag">REST APIs</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="skill-header">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-accent)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                            <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+                        </svg>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.2rem;">Data Science</h3>
+                </div>
+                <p class="skill-desc">Extracting insights from complex datasets and building interactive dashboards for
+                    performance analysis.</p>
+                <div class="tags-wrapper">
+                    <span class="skills-page-tag">Tableau</span>
+                    <span class="skills-page-tag">Power BI</span>
+                    <span class="skills-page-tag">Pandas</span>
+                    <span class="skills-page-tag">NumPy</span>
+                    <span class="skills-page-tag">Data Visualization</span>
+                    <span class="skills-page-tag">Statistical Analysis</span>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="skill-header">
+                    <div class="icon-box">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text-accent)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 style="margin: 0; font-size: 1.2rem;">Soft Skills</h3>
+                </div>
+                <p class="skill-desc" style="min-height: auto;">Translating complex technical challenges into actionable
+                    solutions through tight collaboration and out-of-the-box thinking.</p>
+                <div class="tags-wrapper">
+                    <span class="skills-page-tag">Cross-Functional Teamwork</span>
+                    <span class="skills-page-tag">Creative Problem Solving</span>
+                    <span class="skills-page-tag">Analytical Thinking</span>
+                    <span class="skills-page-tag">Adaptability</span>
+                    <span class="skills-page-tag">Project Scoping</span>
+                    <span class="skills-page-tag">Continuous Learning</span>
+                </div>
+            </article>
 
         </div>
     </div>
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-links">
+            <div class="footer-links" style="padding-top: 2rem;">
                 <a href="https://github.com/nivb852" class="nav-link" target="_blank"
                     style="display: inline-flex; align-items: center; gap: 0.5rem;">
                     <svg height="20" width="20" viewBox="0 0 16 16" fill="currentColor">
@@ -170,11 +234,11 @@
                     Email
                 </a>
             </div>
-            <p class="mono-text small-text" style="opacity: 0.6; margin-top: 1rem;">Designed & Built by Niv Bitton</p>
+            <p class="mono-text small-text" style="opacity: 0.6; margin-top: 1rem; padding-bottom: 2rem;">Designed &
+                Built by Niv Bitton</p>
         </div>
     </footer>
 
-    <!-- Toast Notification -->
     <div id="toast"
         style="visibility: hidden; min-width: 250px; background-color: var(--text-accent); color: var(--bg-body); text-align: center; border-radius: 4px; padding: 16px; position: fixed; z-index: 1000; left: 50%; bottom: 30px; transform: translateX(-50%); font-family: var(--font-mono); font-size: 0.9rem; font-weight: 600; box-shadow: 0px 4px 10px rgba(0,0,0,0.3);">
         Email copied to clipboard!
@@ -197,7 +261,8 @@
 
                 // Hide after 3 seconds
                 setTimeout(function () {
-                    toast.style.visibility = "hidden";
+                    toast.style.opacity = "0";
+                    setTimeout(() => { toast.style.visibility = "hidden"; }, 300);
                 }, 3000);
             }, function (err) {
                 console.error('Could not copy text: ', err);
